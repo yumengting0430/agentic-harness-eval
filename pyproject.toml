@@ -1,0 +1,9 @@
+[project]
+name = "agentic-harness-eval"
+version = "0.1.0"
+description = "Architecture notes and retrieval vs sandboxed-terminal benchmark analysis for an LLM agentic harness."
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9.0",
+    "pandas>=2.2.0",
+]
